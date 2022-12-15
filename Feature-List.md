@@ -15,6 +15,4 @@
 
 ### 6. Follows
 
-### 7. Tags
-
-### (last one). Production README
+### 7. Production README
