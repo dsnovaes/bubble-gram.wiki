@@ -4,8 +4,8 @@
 
 [Test App Live](https://bubblegram.io)
 
-* [Feature List](https://github.com/dsnovaes/bubble-gram/wiki/Feature-List)
-* Schema
+* [Feature List](Feature-List)
+* [Schema](Schema)
 * Sample State
 * Frontend Routes
 * Backend Routes
