@@ -14,6 +14,12 @@
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
 
+- ```username``` has a index and must be unique
+- ```session_token``` has a index and must be unique
+- has a ```private_profile``` column, so the user can choose if their profile is going to be public (anyone can see their posts) or private (only the ones that follow them will be able to see their posts)
+- has_many photos
+- has_many followers
+
 
 # `posts`
 
@@ -26,6 +32,10 @@
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
+- ```user_id``` has a index and is a foreign key to ```users``` table
+- belongs_to a user
+- has_many comments
+- has_many reactions
 
 # `reactions`
 
@@ -38,6 +48,11 @@
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
+- ```post_id``` and ```user_id``` have indices and are foreign keys to posts and users, respectively
+- has a ```type```, which initially will be a "like" (type: 0) and later on can eventually be a "LOL", "dislike", "love it", "praying for you", etc.
+- ```post_id``` and ```user_id``` must be a unique pair, so a user can react only once to a post
+- belongs_to a user
+- belongs_to a post
 
 # `comments`
 
@@ -50,6 +65,11 @@
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
+- ```post_id``` and ```user_id``` have indices and are foreign keys to posts and users, respectively
+- a user can comment as many times as they want on a post
+- belongs_to a user
+- belongs_to a post
+
 
 # `follows`
 
@@ -61,3 +81,9 @@
 | ```status```     | string    | not null, default: "pending"   |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
+
+- ```user_id``` and ```following``` have indices and are foreign keys both to users
+- has a ```status```, which by default will be a "pending", so the user can accept or not a request to be followed - if their profile has a ```profile_private``` as "private"
+- ```user_id``` and ```following``` must be a unique pair, so a user can follow a other user only once
+- belongs_to a user
+- belongs_to a post
