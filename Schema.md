@@ -16,7 +16,7 @@
 
 - ```username``` has a index and must be unique
 - ```session_token``` has a index and must be unique
-- has a ```private_profile``` column, so the user can choose if their profile is going to be public (anyone can see their posts) or private (only the ones that follow them will be able to see their posts)
+- has a ```private_profile``` column, so the user can choose if their profile is going to be public (anyone can see their posts) or private (only the ones that follow them will be able to see their posts). by default it will be set to public (**false** value)
 - has_many photos
 - has_many followers
 
@@ -37,6 +37,7 @@
 - has_many comments
 - has_many reactions
 
+
 # `reactions`
 
 | column name      | data type | details                        |
@@ -53,6 +54,7 @@
 - ```post_id``` and ```user_id``` must be a unique pair, so a user can react only once to a post
 - belongs_to a user
 - belongs_to a post
+
 
 # `comments`
 
@@ -82,8 +84,6 @@
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
-- ```user_id``` and ```following``` have indices and are foreign keys both to users
-- has a ```status```, which by default will be a "pending", so the user can accept or not a request to be followed - if their profile has a ```profile_private``` as "private"
-- ```user_id``` and ```following``` must be a unique pair, so a user can follow a other user only once
-- belongs_to a user
-- belongs_to a post
+- ```user_id``` and ```following``` have indices and are foreign keys both to ```users```
+- has a ```status```, which by default will be "pending", so the user can accept or not a request to be followed - if their profile has a ```profile_private``` as "private"
+- ```user_id``` and ```following``` must be a unique pair, so a user can follow another user only once
