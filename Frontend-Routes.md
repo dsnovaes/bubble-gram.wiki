@@ -9,11 +9,6 @@
 - Where the logged in user can change their settings
 
 
-# ```/user/:username```
-
-- User profile page
-
-
 # ```/posts/:post_id```
 
 - URL of a single post
@@ -22,3 +17,8 @@
 # ```/explore```
 
 - Page with posts of users with public profiles and recommendations to follow
+
+
+# ```/:username```
+
+- User profile page
