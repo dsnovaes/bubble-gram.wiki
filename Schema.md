@@ -7,7 +7,7 @@
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, unique, indexed |
 | ```name```            | string    | not null                  |
-| ```e-mail```          | string    | not null                  |
+| ```email```          | string    | not null                  |
 | ```bio```             | string    |                           |
 | ```profile_picture``` | [tbd]     |                           |
 | ```private_profile``` | boolean   | not null, default: false  |
