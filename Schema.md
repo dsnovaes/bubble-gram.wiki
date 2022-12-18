@@ -7,9 +7,9 @@
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, unique, indexed |
 | ```name```            | string    | not null                  |
-| ```email```          | string    | not null                  |
+| ```email```           | string    | not null                  |
 | ```bio```             | string    |                           |
-| ```profile_picture``` | [tbd]     |                           |
+| ```profile_picture``` | [string?] |                           |
 | ```private_profile``` | boolean   | not null, default: false  |
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
@@ -26,7 +26,7 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | ```id```         | bigint    | not null, primary key          |
-| ```file```       | [tbd]     | not null                       |
+| ```media_url```  | [string?] | not null                       |
 | ```user_id```    | bigint    | not null, indexed, foreign key |
 | ```caption```    | text      |                                |
 | ```created_at``` | datetime  | not null                       |
