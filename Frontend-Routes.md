@@ -4,7 +4,7 @@
 - If the user is not logged in, then it will be the home of the application, where the user can either log in ou sign up in the same page
 
 
-# ```settings```
+# ```/settings```
 
 - Where the logged in user can change their settings
 
@@ -19,6 +19,6 @@
 - URL of a single post
 
 
-# ```explore```
+# ```/explore```
 
 - Page with posts of users with public profiles and recommendations to follow
