@@ -85,5 +85,5 @@
 | ```updated_at``` | datetime  | not null                       |
 
 - ```user_id``` and ```following``` have indices and are foreign keys both to ```users```
-- has a ```status```, which by default will be "pending", so the user can accept or not a request to be followed - if their profile has a ```profile_private``` as "private"
+- has a ```status```, which by default will be "pending", so the user can accept or not a request to be followed - if their profile has a ```profile_private``` as **true**
 - ```user_id``` and ```following``` must be a unique pair, so a user can follow another user only once
