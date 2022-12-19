@@ -13,7 +13,8 @@ relates with table ```reactions```
 
 # ```/api/sessions```
 relates with table ```users```
-- PUT | sets a session_token to the the user logging in or logging out
+- CREATE | sets a session_token to the the user logging in
+- DESTROY | logs a user out, setting the session_token to nil
 
 
 # ```/api/users```
