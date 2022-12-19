@@ -1,24 +1,17 @@
 # ```/```
-
-- If the user is logged in, then it will be their feed.
-- If the user is not logged in, then it will be the home of the application, where the user can either log in ou sign up in the same page
+- If the user is logged in, then the `Feed` will be rendered.
+- If the user is not logged in, then it will be the `Home` of the application, where the user can either log in ou sign up in the same page
 
 
 # ```/settings```
-
-- Where the logged in user can change their settings
+`Settings`
 
 
 # ```/posts/:post_id```
-
-- URL of a single post
-
+`Post`
 
 # ```/explore```
-
-- Page with posts of users with public profiles and recommendations to follow
-
+`Explore`
 
 # ```/:username```
-
-- User profile page
+`User`
