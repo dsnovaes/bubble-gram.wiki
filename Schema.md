@@ -63,7 +63,7 @@
 | ```id```         | bigint    | not null, primary key          |
 | ```post_id```    | bigint    | not null, indexed, foreign key |
 | ```user_id```    | bigint    | not null, indexed, foreign key |
-| ```content```    | text      | not null                       |
+| ```body```       | text      | not null                       |
 | ```created_at``` | datetime  | not null                       |
 | ```updated_at``` | datetime  | not null                       |
 
@@ -75,15 +75,15 @@
 
 # `follows`
 
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| ```id```         | bigint    | not null, primary key          |
-| ```user_id```    | bigint    | not null, indexed, foreign key |
-| ```following```  | bigint    | not null, indexed, foreign key |
-| ```status```     | string    | not null, default: "pending"   |
-| ```created_at``` | datetime  | not null                       |
-| ```updated_at``` | datetime  | not null                       |
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| ```id```          | bigint    | not null, primary key          |
+| ```follower_id``` | bigint    | not null, indexed, foreign key |
+| ```following_id```| bigint    | not null, indexed, foreign key |
+| ```status```      | string    | not null, default: "pending"   |
+| ```created_at```  | datetime  | not null                       |
+| ```updated_at```  | datetime  | not null                       |
 
-- ```user_id``` and ```following``` have indices and are foreign keys both to ```users```
+- ```follower_id``` and ```following_id``` have indices and are foreign keys both to ```users```
 - has a ```status```, which by default will be "pending", so the user can accept or not a request to be followed - if their profile has a ```profile_private``` as **true**
 - ```user_id``` and ```following``` must be a unique pair, so a user can follow another user only once
