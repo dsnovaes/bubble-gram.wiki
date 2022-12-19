@@ -1,15 +1,15 @@
 * ### ``/``
-** If the user is logged in, then the `Feed` will be rendered.
-** If the user is not logged in, then it will be the `Home` of the application, where the user can either log in ou sign up in the same page
+  * If the user is logged in, then the `Feed` will be rendered.
+  * If the user is not logged in, then it will be the `Home` of the application, where the user can either log in ou sign up in the same page
 
 * ### ``/settings``
-- `Settings`
+  * `Settings`
 
 * ### ```/posts/:post_id```
-- `Post`
+  * `Post`
 
 * ### ```/explore```
-- `Explore`
+  * `Explore`
 
 * ### ```/:username```
-- `User`
+  * `User`
