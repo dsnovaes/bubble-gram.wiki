@@ -1,0 +1,67 @@
+```javascript
+{
+  entities: {
+    posts: {
+      1: {
+        id: 1,
+        user_id: 3,
+        caption: "The bay area is so beautiful",
+        media_url: "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-15/36999467_495565054228773_6316845643335729152_n.jpg?stp=dst-jpg_e35&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_cat=109&_nc_ohc=sx0syHCqAw4AX-murbQ&edm=ABmJApABAAAA&ccb=7-5&ig_cache_key=MTgyOTEzODI0NDczNjMyMDYwNQ%3D%3D.2-ccb7-5&oh=00_AfB8x5gH4ZoRdlaZcgMcKj6Q9VBLxmuQZHW7tRBeP5FZjA&oe=63A36692&_nc_sid=6136e7",
+      },
+      2: {
+        id: 2,
+        user_id: 1,
+        media_url: "https://www.optics-trade.eu/blog/wp-content/uploads/2020/12/Bird-Watching-HQ.jpg"
+      },
+      3: {
+        id: 3,
+        user_id: 4,
+        media_url: "https://remote-tools-images.s3.amazonaws.com/programmer-memes/10.jpg"
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "diego",
+        name: "Diego Novaes", 
+        email: "dsnovaes1@gmail.com", 
+        bio: "Founder of BubbleGram",
+        profile_picture: "https://boredhumans.b-cdn.net/faces2/91.jpg"
+      },
+      25: {
+        id: 25,
+        username: "coding_memes",
+        name: "Coding Memes", 
+        email: "codingmemes@appacademy.io", 
+        bio: "The best coding memes", 
+        profile_picture: "https://boredhumans.b-cdn.net/faces2/572.jpg"
+      },
+      33: {
+        id: 33,
+        username: "disney", 
+        name: "Disney World", 
+        email: "disney@world.io", 
+        profile_picture: "https://boredhumans.b-cdn.net/faces2/572.jpg", 
+        private_profile: true
+      }
+    },
+    reactions: {
+        1: {
+           id: 1, 
+           user_id: 2,
+           post_id: 1,
+           type_of_reaction: "like"
+        }
+    }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    commentForm: ["Comment body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
+```
