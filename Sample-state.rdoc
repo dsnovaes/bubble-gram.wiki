@@ -112,6 +112,9 @@
   errors: {
     login: ["Incorrect username/password combination"],
     commentForm: ["Comment body cannot be blank"],
+    blockedUser: ["Can't request to follow a user who has blocked you"],
+    followSelf: ["Can't follow yourself"],
+    reactOnce: ["Can't react more than once to a post"]
   },
   session: { currentUserId: 25 }
 }
