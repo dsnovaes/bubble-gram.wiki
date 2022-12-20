@@ -1,4 +1,4 @@
-# ```/api/follows/:user_id```
+# ```/api/follows```
 relates with table ```follows```
 - POST | Request to follow other user
 - DELETE | Unfollow or cancel request to follow
