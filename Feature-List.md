@@ -7,7 +7,7 @@
 * Users can use a demo login to try the site
 * User can't use certain features without logging in
 
-### 3. Photos (1/5/2023, 3 days)
+### 3. Posts (1/5/2023, 3 days)
 * Logged in users can view photos of other users
 * Logged in users can post photos on their own profile
 * Logged in users can delete their own photos
