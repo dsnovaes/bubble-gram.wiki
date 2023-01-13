@@ -2,7 +2,7 @@
 
 # Test Design Documents
 
-[Test App Live](Change-This)
+[Test App Live](https://bubblegram.onrender.com/)
 
 * [Feature List](Feature-List)
 * [Schema](Schema)
